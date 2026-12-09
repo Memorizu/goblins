@@ -9,8 +9,8 @@ export default class UInterface {
   private root: HTMLElement
   private statistics: HTMLElement
 
-  private scoreValue: HTMLElement
-  private movesValue: HTMLElement
+  private scoreValue!: HTMLElement
+  private movesValue!: HTMLElement
 
   private cells: HTMLElement[][] = []
   private img: HTMLImageElement
