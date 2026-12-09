@@ -1,1 +1,1 @@
-![Build](https://github.com/Memorizu/goblins/actions/workflows/deploy.yml/badge.svg?branch=main&event=push)
+![Build](https://github.com/Memorizu/goblins/actions/workflows/deploy.yml/badge.svg)
